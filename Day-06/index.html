@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form action="#" method="post"> 
+        <fieldset>
+            <legend>Student details</legend>
+            <label for="fullname">Full name</label>
+            <input type="text" id="fullname" name="fullname" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password">
+
+            <label for="date">Date of birth</label>
+            <input type="date" id="date" name="date">
+
+            <label>Gender</label>
+
+            <label for="female">Female</label>
+            <input type="radio" id="female" name="gender" value="female">
+
+            <label for="male">Male</label>
+            <input type="radio" id="male" name="gender" value="male">
+
+            <label for="others">Others</label>
+            <input type="radio" id="others" name="gender" value="others">
+
+            <label for="course">Select a course</label>
+
+            <select id="course" name="course" required>
+                <option value="" disabled selected>Select a course</option>
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="javascript">JavaScript</option>
+            </select>
+            
+            <label for="coding">Coding</label>
+            <input type="checkbox" id="coding" name="interest" value="coding">
+
+            <label for="designing">Designing</label>
+            <input type="checkbox" id="designing" name="interest" value="designing">
+
+            <label for="problemsolving">Problem solving</label>
+            <input type="checkbox" id="problemsolving" name="interest" value="problemsolving">
+
+            <label for="message">Additional Message</label>
+
+            <textarea name="message" id="message" placeholder="Tell us about yourself"></textarea>
+            
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+    </form>
+</body>
+</html>
