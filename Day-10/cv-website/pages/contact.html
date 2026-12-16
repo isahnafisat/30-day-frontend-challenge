@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A personal CV website introducing me, my 
+    education, skills and learning journey">
+    <title>My CV | Contact</title>
+    <link rel="icon" href="../images/favicon.png" type="image/png">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <header>
+        <h1>My CV | Contact</h1>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="education.html">Education</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+            <p>
+                I'd love to hear from you! Feel free to reach out if you have 
+                any questions, opportunities, or just want to connect. 
+                I'll be happy to hear from you.
+            </p>
+            <form>
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+                <label for="reason">Reason for Contacting</label>
+                <select name="reason" id="reason" required>
+                    <option value="">Select a reason</option>
+                    <option value="General Enquiry">General Enquiry</option>
+                    <option value="Collaboration">Collaboration</option>
+                    <option value="Job Opportunity">Job Opportunity</option>
+                </select>
+                <label for="message">Your Message</label>
+                <textarea name="message" id="message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>&copy; 2026 Nafisat</footer>
+</body>
+</html>

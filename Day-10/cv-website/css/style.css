@@ -1,0 +1,23 @@
+body {
+    background-color: #f4f7fb;
+}
+
+h1 {
+    color: turquoise;
+}
+
+.highlight {
+    color: purple;
+}
+
+#main-title {
+    font-size: large;
+}
+
+h1, h2 {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav a {
+    color: brown;
+}
