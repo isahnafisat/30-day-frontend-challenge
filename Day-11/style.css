@@ -1,0 +1,34 @@
+#title {
+    color: red;
+}
+
+.heading {
+    color: green;
+}
+
+h1 {
+    color: blue;
+}
+
+.heading {
+    color: purple;
+}
+
+.heading {
+    color: orange;
+}
+
+body {
+    color: turquoise;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 10px solid black;
+}
+/*
+#title  id 0,1,0,0
+.heading  class 0,0,1,0
+h1  element 0,0,0,1
+.heading  class 0,0,1,0
+.heading  class 0,0,1,0
+body    element  0,0,0,1
+p   element 0,0,0,1
+*/
