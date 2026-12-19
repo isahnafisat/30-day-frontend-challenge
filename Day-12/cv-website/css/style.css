@@ -1,3 +1,8 @@
+* { 
+    box-sizing: border-box; 
+}
+
+
 body {
     background-color: #f4f7fb;
     font-family: 'Open Sans', sans-serif;
