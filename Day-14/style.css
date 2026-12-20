@@ -1,0 +1,61 @@
+.box {
+    background-color: rgb(239, 207, 160);
+    width: 70%;
+    height: 50px;
+    border: 2px solid burlywood;
+    position: relative;
+    top: 20px;
+    left: 10px;
+}
+
+.card {
+    background-color: rgb(89, 62, 21);
+    width: 60%;
+    height: 200px;
+    border: 2px solid black;
+    position: relative;
+
+}
+
+.badge {
+    background-color: rgb(51, 202, 202);
+    width: 40%;
+    height: 100px;
+    border: 1px solid brown;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+nav {
+    background-color: rgb(242, 208, 167);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+.box-1 {
+    position: relative;
+    background-color: blue;
+    width: 300px;
+    height: 200px;
+    border: 1px solid black;
+    z-index: 100;
+}
+
+.box-2 {
+    position: relative;
+    background-color: teal;
+    width: 300px;
+    height: 200px;
+    border: 1px solid burlywood;
+    top: -75px;
+    left: 70px;
+    z-index: 80;
+}

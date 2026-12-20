@@ -64,3 +64,16 @@ nav a {
     background-color: hsl(0, 0%, 100%);
     padding: 20px;
 }
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: rgb(242, 208, 167);
+}
+
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
