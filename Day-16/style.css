@@ -1,0 +1,50 @@
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.gallery .featured {
+    grid-column: span 2;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    grid-template-areas:
+        "header header"
+        "main aside"
+        "footer footer"
+    ;
+    gap: 20px;
+}
+
+header {
+    grid-area: header;
+    padding: 16px;
+    background-color: antiquewhite;
+}
+
+main {
+    grid-area: main;
+    padding: 16px;
+    background-color: aliceblue;
+}
+
+aside {
+    grid-area: aside;
+    padding: 16px;
+    background-color: aqua;
+}
+
+footer {
+    grid-area: footer;
+    padding: 16px;
+    background-color: aquamarine;
+}
